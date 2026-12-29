@@ -7,24 +7,28 @@
     "data": {
         "libraries": [
           {
-            "name": "Hymnal",
-            "folder_name": "Hymnal",
+            "name": "SDACH Philippines",
             "file_id": "GOOGLE_DRIVE_FILE_ID_1"
           },
           {
-            "name": "Bible",
-            "folder_name": "Bible",
+            "name": "SDACH Philippines (old accompaniments)",
+            "file_id": "GOOGLE_DRIVE_FILE_ID_1"
+          },
+          {
+            "name": "SDA Hymnal",
             "file_id": "GOOGLE_DRIVE_FILE_ID_2"
           },
           {
-            "name": "Accompaniment",
-            "folder_name": "Accompaniment",
+            "name": "Sabbath Worship Responses",
+            "file_id": "GOOGLE_DRIVE_FILE_ID_3"
+          },
+          {
+            "name": "Old Responses",
             "file_id": "GOOGLE_DRIVE_FILE_ID_3"
           }
         ],
         "bundle": {
           "name": "Advent Media Player - With Accompaniment",
-          "folder_name": "Advent Media Player - With Accompaniment",
           "file_id": "1C_lfLaA7g7mUIY8KbBBG_hxil842YPxs"
         }
     },
